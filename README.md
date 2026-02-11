@@ -226,9 +226,31 @@ aidlc-docs/
 
 Application code is generated in the workspace root, not inside `aidlc-docs/`.
 
-## Syncing Upstream Rules
+## Updating
 
-The reference rules are sourced from [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows). To pull the latest rules:
+### Quick Update (recommended for manual installs)
+
+If you installed via Method 2 or 3, run this to sync upstream rules and update your installation in one step:
+
+```bash
+bash install.sh --update
+```
+
+This will:
+1. Pull the latest rules from [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows)
+2. Re-copy updated files to all detected installation locations
+
+### Plugin Update
+
+If you installed via the plugin marketplace:
+
+```
+/plugin update aidlc-workflow
+```
+
+### Syncing Upstream Rules Only
+
+To sync upstream rules without re-installing:
 
 ```bash
 bash plugins/aidlc-workflow/scripts/sync-rules.sh

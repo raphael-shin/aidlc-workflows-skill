@@ -4,13 +4,13 @@ description: >-
   AI-Driven Development Life Cycle (AI-DLC) workflow for intelligent adaptive
   software development. Guides projects through three phases: Inception (requirements,
   design, planning), Construction (code generation, testing), and Operations (deployment).
-  Use when the user says "Using AI-DLC", "AI-DLC로", "Start AI-DLC", "start development",
-  "build an app", "create a project", or requests a structured development workflow.
+  Use when the user explicitly says "Using AI-DLC", "AI-DLC로", "Start AI-DLC",
+  "AI-DLC workflow", or invokes via /aidlc command.
 license: MIT-0
 compatibility: Designed for Claude Code. Requires git for rule synchronization.
 metadata:
   author: awslabs
-  version: "1.0"
+  version: "1.0.0"
   source: https://github.com/awslabs/aidlc-workflows
 allowed-tools: Read Write Edit Glob Grep Bash Task
 ---
