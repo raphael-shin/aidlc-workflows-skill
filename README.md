@@ -140,7 +140,7 @@ Or from a local clone:
 **Step 2.** Install the plugin:
 
 ```
-/plugin install aidlc
+/plugin install aidlc-workflow
 ```
 
 **Step 3.** Verify the installation:
@@ -149,12 +149,12 @@ Or from a local clone:
 /plugin list
 ```
 
-You should see `aidlc` in the installed plugins list.
+You should see `aidlc-workflow` in the installed plugins list.
 
 **Updating:**
 
 ```
-/plugin update aidlc
+/plugin update aidlc-workflow
 ```
 
 ### Method 2: Install Script
@@ -181,14 +181,14 @@ Copy the skill files directly to your Claude Code skills directory.
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -R plugins/aidlc/skills/aidlc ~/.claude/skills/aidlc
+cp -R plugins/aidlc-workflow/skills/aidlc ~/.claude/skills/aidlc
 ```
 
 **Local (current project only):**
 
 ```bash
 mkdir -p .claude/skills
-cp -R plugins/aidlc/skills/aidlc .claude/skills/aidlc
+cp -R plugins/aidlc-workflow/skills/aidlc .claude/skills/aidlc
 ```
 
 ## Usage
@@ -196,13 +196,13 @@ cp -R plugins/aidlc/skills/aidlc .claude/skills/aidlc
 Once installed, start the AI-DLC workflow in Claude Code:
 
 ```
+/aidlc-workflow:aidlc Build a REST API with user authentication
+```
+
+Or if installed manually (Method 2/3):
+
+```
 /aidlc Build a REST API with user authentication
-```
-
-Or with the full plugin prefix:
-
-```
-/aidlc:aidlc Build a REST API with user authentication
 ```
 
 You can also trigger the workflow with natural language phrases like "Using AI-DLC", "Start AI-DLC", or "AI-DLC로".
@@ -231,10 +231,10 @@ Application code is generated in the workspace root, not inside `aidlc-docs/`.
 The reference rules are sourced from [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows). To pull the latest rules:
 
 ```bash
-bash plugins/aidlc/scripts/sync-rules.sh
+bash plugins/aidlc-workflow/scripts/sync-rules.sh
 ```
 
-This script clones or updates the upstream repository and copies the rule files into `plugins/aidlc/skills/aidlc/references/`, rewriting internal cross-reference paths for Claude Code compatibility.
+This script clones or updates the upstream repository and copies the rule files into `plugins/aidlc-workflow/skills/aidlc/references/`, rewriting internal cross-reference paths for Claude Code compatibility.
 
 ## Project Structure
 
@@ -243,7 +243,7 @@ aidlc-workflows-skill/
 ├── README.md
 ├── install.sh                          # Interactive installer
 └── plugins/
-    └── aidlc/
+    └── aidlc-workflow/
         ├── .claude-plugin/
         │   └── plugin.json             # Plugin metadata
         ├── scripts/

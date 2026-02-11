@@ -1,0 +1,11 @@
+# Claude Code local settings
+.claude/
+
+# OS files
+.DS_Store
+
+# Node
+node_modules/
+
+# Sync temp files
+plugins/aidlc-workflow/scripts/.aidlc-upstream/

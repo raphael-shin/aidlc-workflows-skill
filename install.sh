@@ -57,21 +57,21 @@ case $choice in
             echo "Run these commands inside Claude Code:"
             echo ""
             echo -e "  ${BLUE}/plugin marketplace add ${SCRIPT_DIR}${NC}"
-            echo -e "  ${BLUE}/plugin install aidlc@aidlc-workflows${NC}"
+            echo -e "  ${BLUE}/plugin install aidlc-workflow${NC}"
             echo ""
             echo "Or if this repo is on GitHub:"
             echo ""
             echo -e "  ${BLUE}/plugin marketplace add <owner>/<repo>${NC}"
-            echo -e "  ${BLUE}/plugin install aidlc@aidlc-workflows${NC}"
+            echo -e "  ${BLUE}/plugin install aidlc-workflow${NC}"
         else
             echo -e "${BLUE}Adding marketplace...${NC}"
             claude plugin marketplace add "$SCRIPT_DIR" 2>/dev/null || true
             echo ""
             echo -e "${BLUE}Installing plugin...${NC}"
-            claude plugin install aidlc@aidlc-workflows 2>/dev/null || true
+            claude plugin install aidlc-workflow 2>/dev/null || true
             echo ""
             echo -e "${GREEN}Plugin installed via marketplace.${NC}"
-            echo -e "${YELLOW}To update later: /plugin update aidlc@aidlc-workflows${NC}"
+            echo -e "${YELLOW}To update later: /plugin update aidlc-workflow${NC}"
         fi
         ;;
     2)
@@ -80,7 +80,7 @@ case $choice in
         TARGET="$HOME/.claude/skills/aidlc"
         mkdir -p "$HOME/.claude/skills"
         [ -d "$TARGET" ] && rm -rf "$TARGET"
-        cp -R "$SCRIPT_DIR/plugins/aidlc/skills/aidlc" "$TARGET"
+        cp -R "$SCRIPT_DIR/plugins/aidlc-workflow/skills/aidlc" "$TARGET"
         echo -e "${GREEN}Skill installed at: ${TARGET}${NC}"
         echo -e "${YELLOW}Note: Global skills are available in all your Claude Code projects.${NC}"
         ;;
@@ -90,7 +90,7 @@ case $choice in
         TARGET="./.claude/skills/aidlc"
         mkdir -p "./.claude/skills"
         [ -d "$TARGET" ] && rm -rf "$TARGET"
-        cp -R "$SCRIPT_DIR/plugins/aidlc/skills/aidlc" "$TARGET"
+        cp -R "$SCRIPT_DIR/plugins/aidlc-workflow/skills/aidlc" "$TARGET"
         echo -e "${GREEN}Skill installed at: ${TARGET}${NC}"
         echo -e "${YELLOW}Note: Local skills are only available in this project directory.${NC}"
         ;;
@@ -106,6 +106,6 @@ echo -e "${GREEN}║                    Installation Complete!                  
 echo -e "${GREEN}╚══════════════════════════════════════════════════════════════╝${NC}"
 echo ""
 echo "To use AI-DLC in Claude Code:"
-echo -e "  ${BLUE}/aidlc:aidlc [your task description]${NC}    (plugin method)"
+echo -e "  ${BLUE}/aidlc-workflow:aidlc [your task description]${NC}    (plugin method)"
 echo -e "  ${BLUE}/aidlc [your task description]${NC}           (manual method)"
 echo ""
