@@ -1,0 +1,12 @@
+{
+  "name": "aidlc",
+  "description": "AI-Driven Development Life Cycle (AI-DLC) workflow for intelligent adaptive software development",
+  "version": "1.0.0",
+  "author": {
+    "name": "awslabs"
+  },
+  "homepage": "https://github.com/awslabs/aidlc-workflows",
+  "repository": "https://github.com/awslabs/aidlc-workflows",
+  "license": "MIT-0",
+  "keywords": ["aidlc", "ai-dlc", "development-lifecycle", "workflow"]
+}
