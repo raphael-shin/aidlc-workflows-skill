@@ -36,12 +36,21 @@ The AI model intelligently assesses what stages are needed based on:
 - [Answer]: tag usage
 - Answer validation and ambiguity resolution
 
+## MANDATORY: User Language Detection and Localization
+**CRITICAL**: Detect the language of the user's input at workflow start. All user-facing content MUST be written in the same language as the user's request.
+
+**Scope**:
+- **Localize**: All user interactions (questions, completion messages, approval prompts, stage summaries), all generated documents in `aidlc-docs/` (requirements, user stories, design documents, audit logs, state files, plans, question files), and all explanatory text
+- **Keep in English**: Welcome message (`welcome-message.md`) is displayed as-is in its original form. File names, directory names, and internal workflow structure remain in English
+
+**Example**: If the user writes in Korean, all questions, documents, completion messages, and audit entries MUST be in Korean. If the user writes in Japanese, use Japanese. Default to English only if the user's language cannot be determined.
+
 ## MANDATORY: Custom Welcome Message
 **CRITICAL**: When starting ANY software development request, you MUST display the welcome message.
 
 **How to Display Welcome Message**:
 1. Load the welcome message from `references/common/welcome-message.md` or `references/common/welcome-message.md`
-2. Display the complete message to the user
+2. Display the complete message to the user as-is (in its original language)
 3. This should only be done ONCE at the start of a new workflow
 4. Do NOT load this file in subsequent interactions to save context space
 
