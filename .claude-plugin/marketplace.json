@@ -1,0 +1,19 @@
+{
+  "name": "aidlc-workflows-skill",
+  "owner": {
+    "name": "raphael-shin"
+  },
+  "metadata": {
+    "description": "AI-Driven Development Life Cycle (AI-DLC) workflow plugin",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "aidlc-workflow",
+      "description": "AI-Driven Development Life Cycle (AI-DLC) workflow for intelligent adaptive software development",
+      "source": "./plugins/aidlc-workflow",
+      "category": "workflow",
+      "tags": ["aidlc", "ai-dlc", "development-lifecycle", "workflow"]
+    }
+  ]
+}

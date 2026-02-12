@@ -5,13 +5,8 @@
   "author": {
     "name": "raphael-shin"
   },
-  "upstream": {
-    "source": "https://github.com/awslabs/aidlc-workflows",
-    "license": "MIT-0"
-  },
   "homepage": "https://github.com/raphael-shin/aidlc-workflows-skill",
   "repository": "https://github.com/raphael-shin/aidlc-workflows-skill",
   "license": "MIT-0",
-  "keywords": ["aidlc", "ai-dlc", "development-lifecycle", "workflow", "claude-code-plugin"],
-  "categories": ["workflow", "development"]
+  "keywords": ["aidlc", "ai-dlc", "development-lifecycle", "workflow", "claude-code-plugin"]
 }
